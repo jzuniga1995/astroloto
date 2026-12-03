@@ -2,7 +2,6 @@
 // src/pages/juga-3.astro
 import Layout from '../layouts/Layout.astro';
 import Anuncio from '../components/Anuncio.astro';
-import PromoBanner from '../components/PromoBanner.astro';
 import CoberturaPaises from '../components/CoberturaPaises.astro';
 import { Dice3, Calendar, Clock, Target, Star, CheckCircle, Gamepad2, CircleDollarSign, Calculator, Flame, Snowflake, Wallet, TrendingUp, OctagonX, Repeat, Clock4, MapPin, AlertTriangle, GraduationCap, Lightbulb, Clover,Check,} from 'lucide-astro';
 import ResultadosSorteos from '../components/ResultadosSorteos.astro';
@@ -19,63 +18,18 @@ const horaISO    = fechaHondurasISO();
 
 <Layout>
 
-
 <Fragment slot="head">
     <title>Jugá 3 Honduras HOY – Resultados 11 AM, 3 PM y 9 PM en Vivo</title>
 
     <meta name="description" content="Resultados de Jugá 3 Honduras HOY en vivo. Números ganadores del 000 al 999. Sorteos 11AM, 3PM y 9PM, gratis desde Honduras, Costa Rica y EE.UU.">
 
-    <meta name="keywords" content="
-        juga 3 honduras, resultados juga 3 hoy, juga 3 honduras en vivo,
-        numeros ganadores juga 3, sorteos juga 3 honduras, loteria juga 3,
-        resultados loteria juga 3, juga 3 hn,
-        juga 3 honduras 11am, juga 3 honduras 3pm, juga 3 honduras 9pm,
-        como ganar juga 3, cuanto paga juga 3, donde jugar juga 3,
-        estrategias juga 3, probabilidades juga 3, historico juga 3, premios juga 3,
-        numeros calientes juga 3, numeros frios juga 3,
-        juga 3 resultados ayer, consultar juga 3, verificar boleto juga 3,
-        juga tres honduras, jugá tres, juga 3 tegucigalpa, juga 3 san pedro sula,
-
-        juga 3 honduras costa rica, resultados juga 3 costa rica,
-        loteria honduras costa rica juga 3, loto hn juga 3 costa rica,
-        juga 3 hn san jose costa rica, hondureños costa rica juga 3,
-        resultados loteria honduras desde costa rica juga 3,
-        juga 3 en vivo costa rica, loteria centroamericana juga 3,
-
-        juga 3 honduras estados unidos, juga 3 honduras usa,
-        resultados juga 3 miami, juga 3 honduras nueva york,
-        juga 3 honduras houston, juga 3 honduras los angeles,
-        loteria hondureña en estados unidos juga 3,
-        hondureños en usa juga 3, loto hn juga 3 desde estados unidos,
-        juga 3 en vivo usa, diaspora hondureña juga 3,
-        juga tres honduras miami, jugá 3 nueva york
-    ">
-
     <!-- ============== SEO TÉCNICO ============== -->
     <link rel="canonical" href="https://lotohn.com/juga-3">
-    <meta name="author" content="LotoHN - Portal Oficial de Resultados">
+    <meta name="author" content="LotoHN">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
     <meta name="bingbot" content="index, follow">
     <meta http-equiv="content-language" content="es">
-    <meta name="revisit-after" content="1 hour">
-    <meta name="rating" content="general">
-    <meta name="distribution" content="global">
-    <meta name="language" content="Spanish">
-    <meta name="coverage" content="Worldwide">
-    <meta name="target" content="all">
-    <meta name="HandheldFriendly" content="True">
-    <meta name="MobileOptimized" content="320">
-
-    <!-- ============== GEOLOCALIZACIÓN — 3 PAÍSES ============== -->
-    <meta name="geo.region" content="HN">
-    <meta name="geo.placename" content="Honduras, Tegucigalpa, San Pedro Sula, La Ceiba, Choloma, El Progreso, Choluteca, Comayagua, Danlí">
-    <meta name="geo.position" content="14.0650;-87.2172">
-    <meta name="ICBM" content="14.0650, -87.2172">
-    <meta name="geo.region" content="CR">
-    <meta name="geo.placename" content="Costa Rica, San José, Alajuela, Heredia, Liberia">
-    <meta name="geo.region" content="US">
-    <meta name="geo.placename" content="Miami FL, Nueva York NY, Houston TX, Los Angeles CA, New Orleans LA">
 
     <!-- ============== OPEN GRAPH ============== -->
     <meta property="og:type" content="website">
@@ -102,13 +56,6 @@ const horaISO    = fechaHondurasISO();
 
     <!-- ============== TEMA ============== -->
     <meta name="msapplication-TileColor" content="#667eea">
-
-    <!-- ============== HREFLANG ============== -->
-    <link rel="alternate" hreflang="es-HN" href="https://lotohn.com/juga-3">
-    <link rel="alternate" hreflang="es-CR" href="https://lotohn.com/juga-3">
-    <link rel="alternate" hreflang="es-US" href="https://lotohn.com/juga-3">
-    <link rel="alternate" hreflang="es"    href="https://lotohn.com/juga-3">
-    <link rel="alternate" hreflang="x-default" href="https://lotohn.com/juga-3">
 
     <!-- ============== FECHAS DEL ÚLTIMO RESULTADO ============== -->
     <FechasSEO />
@@ -363,7 +310,6 @@ const horaISO    = fechaHondurasISO();
             <strong>Importante:</strong> Los pagos exactos pueden variar ligeramente según la agencia. Siempre pregunta las condiciones antes de apostar.
         </p>
 
-        <PromoBanner />
 
         <h2 class="text-2xl font-bold text-gray-800 mb-6 mt-8 flex items-center gap-2">
             <TrendingUp class="w-7 h-7 text-violet-600" />

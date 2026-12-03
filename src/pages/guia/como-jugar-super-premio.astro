@@ -2,7 +2,6 @@
 // src/pages/guia/como-jugar-super-premio.astro
 import Layout from '../../layouts/Layout.astro';
 import Anuncio from '../../components/Anuncio.astro';
-import PromoBanner from '../../components/PromoBanner.astro';
 import { modificadoDePagina } from '../../lib/fechas.js';
 
 // dateModified salía de una constante escrita a mano que envejecía sola.
@@ -35,33 +34,12 @@ const schemaArticulo = `
 <Fragment slot="head">
     <title>Cómo Jugar el Súper Premio Honduras – Premios Millonarios | LotoHN</title>
     <meta name="description" content="🏆 Cómo jugar el Súper Premio Honduras, el jackpot que se sortea miércoles y sábado 9 PM. Premios, cómo jugar y cómo cobrar. Guía completa gratis.">
-    <meta name="keywords" content="
-        como jugar super premio honduras, super premio honduras guia, super premio loto honduras,
-        jackpot honduras, super premio miercoles sabado, super premio 9pm honduras,
-        premios super premio honduras, como ganar super premio, super premio reglas,
-        loto super premio como funciona, boleto super premio honduras, super premio acumulado,
-        super premio costa rica hondurenos, super premio honduras desde estados unidos,
-        jackpot loteria hondureña, super premio millones, super premio bolas numeros
-    ">
     <link rel="canonical" href="https://lotohn.com/guia/como-jugar-super-premio">
-    <meta name="author" content="LotoHN - Portal Oficial de Resultados">
+    <meta name="author" content="LotoHN">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
     <meta name="bingbot" content="index, follow">
     <meta http-equiv="content-language" content="es">
-    <meta name="revisit-after" content="7 days">
-    <meta name="rating" content="general">
-    <meta name="distribution" content="global">
-    <meta name="HandheldFriendly" content="True">
-    <meta name="MobileOptimized" content="320">
-    <meta name="geo.region" content="HN">
-    <meta name="geo.placename" content="Honduras, Tegucigalpa, San Pedro Sula, La Ceiba, Choloma, El Progreso">
-    <meta name="geo.position" content="14.0650;-87.2172">
-    <meta name="ICBM" content="14.0650, -87.2172">
-    <meta name="geo.region" content="CR">
-    <meta name="geo.placename" content="Costa Rica, San José, Alajuela, Heredia">
-    <meta name="geo.region" content="US">
-    <meta name="geo.placename" content="Miami FL, Nueva York NY, Houston TX, Los Angeles CA">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="LotoHN - Guías Loto Honduras">
     <meta property="og:title" content="🏆 Cómo Jugar el Súper Premio Honduras – Premios Millonarios">
@@ -80,11 +58,6 @@ const schemaArticulo = `
     <meta name="twitter:title" content="🏆 Cómo Jugar el Súper Premio Honduras – Jackpot">
     <meta name="twitter:description" content="El Súper Premio Honduras se sortea miércoles y sábado. Aprende a jugar y ganar el jackpot.">
     <meta name="twitter:image" content="https://lotohn.com/og-super-premio.png">
-    <link rel="alternate" hreflang="es-HN" href="https://lotohn.com/guia/como-jugar-super-premio">
-    <link rel="alternate" hreflang="es-CR" href="https://lotohn.com/guia/como-jugar-super-premio">
-    <link rel="alternate" hreflang="es-US" href="https://lotohn.com/guia/como-jugar-super-premio">
-    <link rel="alternate" hreflang="es"    href="https://lotohn.com/guia/como-jugar-super-premio">
-    <link rel="alternate" hreflang="x-default" href="https://lotohn.com/guia/como-jugar-super-premio">
     <meta property="article:modified_time" content={modificado}>
     <script type="application/ld+json" is:inline set:html={schemaArticulo} />
     <script type="application/ld+json" is:inline>
@@ -225,7 +198,6 @@ const schemaArticulo = `
     <p>Generalmente tenés 90 días desde la fecha del sorteo para cobrar tu premio. Consultá con tu agencia local para confirmar el plazo vigente.</p>
 </section>
 
-<PromoBanner />
 
 <section class="guia-section">
     <h2>🔗 También Te Puede Interesar</h2>

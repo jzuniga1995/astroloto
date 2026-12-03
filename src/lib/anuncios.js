@@ -65,7 +65,7 @@ export const NATIVO = {
 //     LCP no lo paga y una pestaña de fondo no carga nada.
 //   · No entra en las rutas sobrias (legales, formulario, 404).
 //   · `SOCIAL_ACTIVO = false` lo apaga solo, sin tocar los banners.
-export const SOCIAL_ACTIVO = true;
+export const SOCIAL_ACTIVO = false;
 
 export const SCRIPT_SOCIAL =
     'https://pl28763898.profitableratecpmnetwork.com/bb/ee/c0/bbeec0fcb17cd4d4fc49d7e85e3f4f35.js';

@@ -2,7 +2,6 @@
 // src/pages/premia-2.astro
 import Layout from '../layouts/Layout.astro';
 import Anuncio from '../components/Anuncio.astro';
-import PromoBanner from '../components/PromoBanner.astro';
 import CoberturaPaises from '../components/CoberturaPaises.astro';
 import { Award, Calendar, Clock, Dice6, Target, Gamepad2, CircleDollarSign, TrendingUp, Clock4, MapPin, HelpCircle, Trophy, Lightbulb, Clover, Dice3, Star, Coins, BarChart2, BarChart4, MessageCircleQuestion, BookOpen, PieChart, Sparkles, ShieldCheck, Phone, CheckSquare, User, Briefcase, UserRound, Users2, Flame, AlertCircle, Minus, Snowflake, Binary, FlipHorizontal, ListOrdered, Layers, Clock3, Store, Tv, CheckCircle, Check, RefreshCw as RefreshCwIcon } from 'lucide-astro';
 import ResultadosSorteos from '../components/ResultadosSorteos.astro';
@@ -19,61 +18,18 @@ const horaISO    = fechaHondurasISO();
 
 <Layout>
 
-
 <Fragment slot="head">
     <title>Premia 2 Honduras HOY – Resultados 11 AM, 3 PM y 9 PM en Vivo</title>
 
     <meta name="description" content="Resultados de Premia 2 Honduras HOY en vivo. Números ganadores 00-99. Sorteos 11AM, 3PM y 9PM, gratis desde Honduras, Costa Rica y EE.UU.">
 
-    <meta name="keywords" content="
-        premia 2 honduras, resultados premia 2 hoy, premia 2 honduras en vivo, numeros ganadores premia 2,
-        sorteos premia 2 honduras, loteria premia 2, resultados loteria premia 2, premia 2 hn,
-        premia 2 honduras 11am, premia 2 honduras 3pm, premia 2 honduras 9pm,
-        como ganar premia 2, cuanto paga premia 2, donde jugar premia 2,
-        estrategias premia 2, probabilidades premia 2, historico premia 2,
-        ordena2, mixea2, posiciona2, premia 2 mix,
-        numeros calientes premia 2, numeros frios premia 2,
-        premia 2 resultados ayer, consultar premia 2, verificar boleto premia 2,
-        premia dos honduras, premia2, premia 2 tegucigalpa, premia 2 san pedro sula,
-
-        premia 2 honduras costa rica, resultados premia 2 costa rica,
-        loteria honduras costa rica premia 2, loto hn premia 2 costa rica,
-        premia 2 hn san jose costa rica, hondureños costa rica premia 2,
-        resultados loteria honduras desde costa rica, loteria centroamericana costa rica,
-
-        premia 2 honduras estados unidos, premia 2 honduras usa,
-        resultados premia 2 miami, premia 2 honduras nueva york,
-        premia 2 honduras houston, premia 2 honduras los angeles,
-        loteria hondureña en estados unidos premia 2,
-        hondureños en usa premia 2, loto hn premia 2 desde estados unidos,
-        premia 2 en vivo usa, diaspora hondureña premia 2
-    ">
-
     <!-- ============== SEO TÉCNICO ============== -->
     <link rel="canonical" href="https://lotohn.com/premia-2">
-    <meta name="author" content="LotoHN - Portal Oficial de Resultados">
+    <meta name="author" content="LotoHN">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
     <meta name="bingbot" content="index, follow">
     <meta http-equiv="content-language" content="es">
-    <meta name="revisit-after" content="1 hour">
-    <meta name="rating" content="general">
-    <meta name="distribution" content="global">
-    <meta name="language" content="Spanish">
-    <meta name="coverage" content="Worldwide">
-    <meta name="target" content="all">
-    <meta name="HandheldFriendly" content="True">
-    <meta name="MobileOptimized" content="320">
-
-    <!-- ============== GEOLOCALIZACIÓN — 3 PAÍSES ============== -->
-    <meta name="geo.region" content="HN">
-    <meta name="geo.placename" content="Honduras, Tegucigalpa, San Pedro Sula, La Ceiba, Choloma, El Progreso, Choluteca, Comayagua, Danlí">
-    <meta name="geo.position" content="14.0650;-87.2172">
-    <meta name="ICBM" content="14.0650, -87.2172">
-    <meta name="geo.region" content="CR">
-    <meta name="geo.placename" content="Costa Rica, San José, Alajuela, Heredia, Liberia">
-    <meta name="geo.region" content="US">
-    <meta name="geo.placename" content="Miami FL, Nueva York NY, Houston TX, Los Angeles CA, New Orleans LA">
 
     <!-- ============== OPEN GRAPH ============== -->
     <meta property="og:type" content="website">
@@ -101,13 +57,6 @@ const horaISO    = fechaHondurasISO();
     <!-- ============== TEMA ============== -->
     <meta name="msapplication-TileColor" content="#7c3aed">
     <meta name="msapplication-TileImage" content="/mstile-144x144.png">
-
-    <!-- ============== HREFLANG ============== -->
-    <link rel="alternate" hreflang="es-HN" href="https://lotohn.com/premia-2">
-    <link rel="alternate" hreflang="es-CR" href="https://lotohn.com/premia-2">
-    <link rel="alternate" hreflang="es-US" href="https://lotohn.com/premia-2">
-    <link rel="alternate" hreflang="es"    href="https://lotohn.com/premia-2">
-    <link rel="alternate" hreflang="x-default" href="https://lotohn.com/premia-2">
 
     <!-- ============== FECHAS DEL ÚLTIMO RESULTADO ============== -->
     <FechasSEO />
@@ -824,7 +773,6 @@ const horaISO    = fechaHondurasISO();
             </ul>
         </div>
 
-        <PromoBanner />
 
         <h2 class="text-2xl font-bold text-gray-800 mb-4 mt-8 flex items-center gap-2">
             <BookOpen class="w-7 h-7 text-purple-600" />

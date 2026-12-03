@@ -2,7 +2,6 @@
 // src/pages/loto-super-premio.astro
 import Layout from '../layouts/Layout.astro';
 import Anuncio from '../components/Anuncio.astro';
-import PromoBanner from '../components/PromoBanner.astro';
 import CoberturaPaises from '../components/CoberturaPaises.astro';
 import { Trophy, Calendar, Clock, Gem, Target, Award, CheckCircle, BarChart3, Lightbulb, Users, Heart, ShieldCheck,HelpCircle, Gift, Phone, AlertTriangle, Dice3, Clover,  Check } from 'lucide-astro';
 import ResultadosSorteos from '../components/ResultadosSorteos.astro';
@@ -21,63 +20,18 @@ const horaISO    = fechaHondurasISO();
 
    
 
-
 <Fragment slot="head">
     <title>Loto Súper Premio Honduras – Resultados de Hoy en Vivo</title>
 
     <meta name="description" content="Resultados del Súper Premio Honduras HOY. Sorteo millonario de miércoles y sábado 9PM. Números ganadores gratis desde Honduras, Costa Rica y EE.UU.">
 
-    <meta name="keywords" content="
-        loto super premio honduras, resultados super premio hoy, loto honduras super premio,
-        numeros ganadores super premio, sorteo super premio honduras, loteria super premio,
-        resultados loteria super premio, super premio hn,
-        super premio honduras miercoles, super premio honduras sabado,
-        como ganar super premio, cuanto paga super premio, donde jugar super premio,
-        estrategias super premio, probabilidades super premio, historico super premio,
-        premios millonarios honduras, jackpot honduras, super premio millones,
-        combinaciones super premio, boleto ganador super premio, verificar super premio,
-        super premio acumulado, como jugar super premio honduras,
-        agencias super premio, sorteo millonario honduras,
-
-        loto super premio honduras costa rica, super premio honduras costa rica,
-        resultados super premio costa rica, sorteo millonario honduras desde costa rica,
-        loto hn super premio costa rica, loteria millonaria honduras san jose,
-        hondureños costa rica super premio, jackpot honduras desde costa rica,
-        super premio en vivo costa rica,
-
-        loto super premio honduras estados unidos, super premio honduras usa,
-        resultados super premio miami, super premio honduras nueva york,
-        super premio honduras houston, super premio honduras los angeles,
-        loteria millonaria hondureña en estados unidos, jackpot honduras desde usa,
-        hondureños en usa super premio, loto hn super premio estados unidos,
-        diaspora hondureña super premio, sorteo millonario honduras miami
-    ">
-
     <!-- ============== SEO TÉCNICO ============== -->
     <link rel="canonical" href="https://lotohn.com/loto-super-premio">
-    <meta name="author" content="LotoHN - Portal Oficial de Resultados">
+    <meta name="author" content="LotoHN">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
     <meta name="bingbot" content="index, follow">
     <meta http-equiv="content-language" content="es">
-    <meta name="revisit-after" content="1 hour">
-    <meta name="rating" content="general">
-    <meta name="distribution" content="global">
-    <meta name="language" content="Spanish">
-    <meta name="coverage" content="Worldwide">
-    <meta name="target" content="all">
-    <meta name="HandheldFriendly" content="True">
-    <meta name="MobileOptimized" content="320">
-
-    <!-- ============== GEOLOCALIZACIÓN — 3 PAÍSES ============== -->
-    <meta name="geo.region" content="HN">
-    <meta name="geo.placename" content="Honduras, Tegucigalpa, San Pedro Sula, La Ceiba, Choloma, El Progreso, Choluteca, Comayagua, Danlí">
-    <meta name="geo.position" content="14.0650;-87.2172">
-    <meta name="ICBM" content="14.0650, -87.2172">
-    <meta name="geo.region" content="CR">
-    <meta name="geo.placename" content="Costa Rica, San José, Alajuela, Heredia, Liberia">
-    <meta name="geo.region" content="US">
-    <meta name="geo.placename" content="Miami FL, Nueva York NY, Houston TX, Los Angeles CA, New Orleans LA">
 
     <!-- ============== OPEN GRAPH ============== -->
     <meta property="og:type" content="website">
@@ -104,13 +58,6 @@ const horaISO    = fechaHondurasISO();
 
     <!-- ============== TEMA ============== -->
     <meta name="msapplication-TileColor" content="#667eea">
-
-    <!-- ============== HREFLANG ============== -->
-    <link rel="alternate" hreflang="es-HN" href="https://lotohn.com/loto-super-premio">
-    <link rel="alternate" hreflang="es-CR" href="https://lotohn.com/loto-super-premio">
-    <link rel="alternate" hreflang="es-US" href="https://lotohn.com/loto-super-premio">
-    <link rel="alternate" hreflang="es"    href="https://lotohn.com/loto-super-premio">
-    <link rel="alternate" hreflang="x-default" href="https://lotohn.com/loto-super-premio">
 
     <!-- ============== FECHAS DEL ÚLTIMO RESULTADO ============== -->
     <FechasSEO />
@@ -377,7 +324,6 @@ const horaISO    = fechaHondurasISO();
         </div>
         <p class="text-sm text-gray-600 italic mb-6"><em>Nota: Los montos de premios son aproximados y varían según el pozo acumulado y número de ganadores en cada categoría.</em></p>
 
-        <PromoBanner />
 
         <h2 class="text-2xl font-bold text-gray-800 mb-4 mt-8 flex items-center gap-2">
             <Lightbulb class="w-7 h-7 text-violet-600" />

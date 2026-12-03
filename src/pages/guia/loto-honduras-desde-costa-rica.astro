@@ -2,7 +2,6 @@
 // src/pages/guia/loto-honduras-desde-costa-rica.astro
 import Layout from '../../layouts/Layout.astro';
 import Anuncio from '../../components/Anuncio.astro';
-import PromoBanner from '../../components/PromoBanner.astro';
 import { modificadoDePagina } from '../../lib/fechas.js';
 
 // dateModified salía de una constante escrita a mano que envejecía sola.
@@ -35,32 +34,12 @@ const schemaArticulo = `
 <Fragment slot="head">
     <title>Loto Honduras desde Costa Rica – Guía para Hondureños en CR | LotoHN</title>
     <meta name="description" content="🇨🇷 Guía para hondureños en Costa Rica: horarios de Loto Honduras en CR, cómo ver los sorteos y todos los resultados en tiempo real, gratis.">
-    <meta name="keywords" content="
-        loto honduras desde costa rica, hondurenos costa rica loto, resultados loto honduras san jose,
-        ver loto honduras costa rica, juga 3 desde costa rica, pega 3 costa rica honduras,
-        la diaria honduras costa rica, super premio desde costa rica,
-        resultados loto hn alajuela heredia, loto honduras diaspora costa rica,
-        hondurenos costarricenses loto, loto honduras en vivo costa rica,
-        hora sorteo loto honduras costa rica, resultados honduras san jose costa rica,
-        loto hn costa rica gratis, comunidad hondureña costa rica loto
-    ">
     <link rel="canonical" href="https://lotohn.com/guia/loto-honduras-desde-costa-rica">
-    <meta name="author" content="LotoHN - Portal Oficial de Resultados">
+    <meta name="author" content="LotoHN">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
     <meta name="bingbot" content="index, follow">
     <meta http-equiv="content-language" content="es">
-    <meta name="revisit-after" content="7 days">
-    <meta name="rating" content="general">
-    <meta name="distribution" content="global">
-    <meta name="HandheldFriendly" content="True">
-    <meta name="MobileOptimized" content="320">
-    <meta name="geo.region" content="CR">
-    <meta name="geo.placename" content="Costa Rica, San José, Alajuela, Heredia, Cartago, Liberia, Puntarenas, Limón, Pérez Zeledón, Nicoya">
-    <meta name="geo.region" content="HN">
-    <meta name="geo.placename" content="Honduras, Tegucigalpa, San Pedro Sula, La Ceiba">
-    <meta name="geo.position" content="9.7489;-83.7534">
-    <meta name="ICBM" content="9.7489, -83.7534">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="LotoHN - Guías Loto Honduras">
     <meta property="og:title" content="🇨🇷 Loto Honduras desde Costa Rica – Guía para Hondureños">
@@ -78,11 +57,6 @@ const schemaArticulo = `
     <meta name="twitter:title" content="🇨🇷 Loto Honduras desde Costa Rica – Guía Completa">
     <meta name="twitter:description" content="Hondureños en Costa Rica: seguí los resultados de Loto Honduras en tiempo real con LotoHN.">
     <meta name="twitter:image" content="https://lotohn.com/og-image.png">
-    <link rel="alternate" hreflang="es-CR" href="https://lotohn.com/guia/loto-honduras-desde-costa-rica">
-    <link rel="alternate" hreflang="es-HN" href="https://lotohn.com/guia/loto-honduras-desde-costa-rica">
-    <link rel="alternate" hreflang="es-US" href="https://lotohn.com/guia/loto-honduras-desde-costa-rica">
-    <link rel="alternate" hreflang="es"    href="https://lotohn.com/guia/loto-honduras-desde-costa-rica">
-    <link rel="alternate" hreflang="x-default" href="https://lotohn.com/guia/loto-honduras-desde-costa-rica">
     <meta property="article:modified_time" content={modificado}>
     <script type="application/ld+json" is:inline set:html={schemaArticulo} />
     <script type="application/ld+json" is:inline>
@@ -194,7 +168,6 @@ const schemaArticulo = `
     <p>No. Honduras y Costa Rica están en la misma zona UTC-6. Los sorteos ocurren a la misma hora en ambos países.</p>
 </section>
 
-<PromoBanner />
 
 <section class="guia-section">
     <h2>🔗 También Te Puede Interesar</h2>

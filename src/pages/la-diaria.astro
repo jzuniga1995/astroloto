@@ -2,7 +2,6 @@
 // src/pages/la-diaria.astro
 import Layout from '../layouts/Layout.astro';
 import Anuncio from '../components/Anuncio.astro';
-import PromoBanner from '../components/PromoBanner.astro';
 import CoberturaPaises from '../components/CoberturaPaises.astro';
 import { Star, Calendar, Clock, Target, Zap, CheckCircle, Sparkles, CircleDollarSign, BarChart3, Gem, HelpCircle, Gift, GraduationCap, MapPin, AlertTriangle, TrendingUp, Award, Heart, RefreshCw, Phone, Check, Clover, BarChart2,Dice3 } from 'lucide-astro';
 import ResultadosSorteos from '../components/ResultadosSorteos.astro';
@@ -19,63 +18,18 @@ const horaISO    = fechaHondurasISO();
 
 <Layout>
 
-
 <Fragment slot="head">
     <title>La Diaria Honduras HOY – Resultados 11 AM, 3 PM y 9 PM en Vivo</title>
 
     <meta name="description" content="¿Qué número jugó hoy en La Diaria? Resultados de las 11 AM, 3 PM y 9 PM con número, signo y multiplicador. Gratis desde Honduras, Costa Rica y EE.UU.">
 
-    <meta name="keywords" content="
-        la diaria honduras, resultados la diaria hoy, la diaria honduras en vivo,
-        numeros ganadores la diaria, signo la diaria, multiplicador la diaria,
-        sorteos la diaria honduras, loteria la diaria, resultados loteria la diaria,
-        la diaria hn, la diaria honduras 11am, la diaria honduras 3pm, la diaria honduras 9pm,
-        como ganar la diaria, cuanto paga la diaria, donde jugar la diaria,
-        estrategias la diaria, probabilidades la diaria, historico la diaria,
-        signos zodiacales la diaria, numeros de la suerte la diaria,
-        la diaria resultados ayer, consultar la diaria, verificar boleto la diaria,
-        la diaria tegucigalpa, la diaria san pedro sula, la diaria ceiba,
-
-        la diaria honduras costa rica, resultados la diaria costa rica,
-        loteria honduras costa rica la diaria, loto hn la diaria costa rica,
-        la diaria hn san jose costa rica, hondureños costa rica la diaria,
-        signo multiplicador la diaria desde costa rica,
-        loteria honduras en vivo costa rica la diaria,
-
-        la diaria honduras estados unidos, la diaria honduras usa,
-        resultados la diaria miami, la diaria honduras nueva york,
-        la diaria honduras houston, la diaria honduras los angeles,
-        loteria hondureña en estados unidos la diaria,
-        hondureños en usa la diaria, loto hn la diaria desde estados unidos,
-        diaspora hondureña la diaria, la diaria en vivo usa,
-        signo la diaria miami, multiplicador la diaria nueva york
-    ">
-
     <!-- ============== SEO TÉCNICO ============== -->
     <link rel="canonical" href="https://lotohn.com/la-diaria">
-    <meta name="author" content="LotoHN - Portal Oficial de Resultados">
+    <meta name="author" content="LotoHN">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
     <meta name="bingbot" content="index, follow">
     <meta http-equiv="content-language" content="es">
-    <meta name="revisit-after" content="1 hour">
-    <meta name="rating" content="general">
-    <meta name="distribution" content="global">
-    <meta name="language" content="Spanish">
-    <meta name="coverage" content="Worldwide">
-    <meta name="target" content="all">
-    <meta name="HandheldFriendly" content="True">
-    <meta name="MobileOptimized" content="320">
-
-    <!-- ============== GEOLOCALIZACIÓN — 3 PAÍSES ============== -->
-    <meta name="geo.region" content="HN">
-    <meta name="geo.placename" content="Honduras, Tegucigalpa, San Pedro Sula, La Ceiba, Choloma, El Progreso, Choluteca, Comayagua, Danlí">
-    <meta name="geo.position" content="14.0650;-87.2172">
-    <meta name="ICBM" content="14.0650, -87.2172">
-    <meta name="geo.region" content="CR">
-    <meta name="geo.placename" content="Costa Rica, San José, Alajuela, Heredia, Liberia">
-    <meta name="geo.region" content="US">
-    <meta name="geo.placename" content="Miami FL, Nueva York NY, Houston TX, Los Angeles CA, New Orleans LA">
 
     <!-- ============== OPEN GRAPH ============== -->
     <meta property="og:type" content="website">
@@ -102,13 +56,6 @@ const horaISO    = fechaHondurasISO();
 
     <!-- ============== TEMA ============== -->
     <meta name="msapplication-TileColor" content="#667eea">
-
-    <!-- ============== HREFLANG ============== -->
-    <link rel="alternate" hreflang="es-HN" href="https://lotohn.com/la-diaria">
-    <link rel="alternate" hreflang="es-CR" href="https://lotohn.com/la-diaria">
-    <link rel="alternate" hreflang="es-US" href="https://lotohn.com/la-diaria">
-    <link rel="alternate" hreflang="es"    href="https://lotohn.com/la-diaria">
-    <link rel="alternate" hreflang="x-default" href="https://lotohn.com/la-diaria">
 
     <!-- ============== FECHAS DEL ÚLTIMO RESULTADO ============== -->
     <FechasSEO />
@@ -525,7 +472,6 @@ const horaISO    = fechaHondurasISO();
             </table>
         </div>
 
-        <PromoBanner />
 
         <h2 class="text-2xl font-bold text-gray-800 mb-6 mt-8 flex items-center gap-2">
             <HelpCircle class="w-7 h-7 text-violet-600" />

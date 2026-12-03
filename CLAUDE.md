@@ -177,7 +177,7 @@ detectan por coincidencia parcial y no por igualdad exacta.
 | `/guia/loto-honduras-desde-costa-rica` | Para la diáspora en CR (misma zona UTC-6) |
 | `/guia/loto-honduras-desde-estados-unidos` | Horarios para ET/CT/MT/PT |
 
-**Regla importante:** Los títulos de las guías **nunca llevan año** — son páginas evergreen. El año puede aparecer en keywords y body, no en `<title>` ni H1.
+**Regla importante:** Los títulos de las guías **nunca llevan año** — son páginas evergreen. El año puede aparecer en la descripción y el cuerpo, no en `<title>` ni H1.
 
 ## Componentes
 
@@ -212,8 +212,6 @@ detectan por coincidencia parcial y no por igualdad exacta.
 - **`FechasSEO.astro`** — `article:published_time` / `article:modified_time`.
 - **`Anuncio.astro`** — Un hueco publicitario. Prop `formato` (ver *Monetización*).
 - **`AnunciosGlobales.astro`** — Rieles laterales, ancla de móvil y permiso de la barra social. Lo pinta `Layout.astro` una vez.
-- **`PromoBanner.astro`** — Banner propio de EmprendeHN (ver *Promoción propia:
-  EmprendeHN*). Sin `id` pinta el que le toca a la página.
 
 ## Librerías compartidas (`src/lib/`)
 
@@ -239,9 +237,6 @@ detectan por coincidencia parcial y no por igualdad exacta.
   `ANUNCIOS_ACTIVOS` (todo) y `SOCIAL_ACTIVO` (solo la barra social), y
   `rutaSobria()`, que deja las legales y el formulario sin barra social. Sin DOM
   ni `window`: la usan el build y el navegador.
-- **`banners.js`** — Los 4 banners de EmprendeHN (`{ id, image, alt, campaign }`),
-  la URL de registro con UTM, el interruptor `PROMO_ACTIVA` y `bannerDeRuta()`.
-  Sin DOM ni `window`.
 
 ## Scripts client-side
 
@@ -311,20 +306,26 @@ Cada página sigue este patrón en el `<slot name="head">`:
 
 1. `<title>` — Sin año en páginas evergreen. Con descripción clara del tema.
 2. `<meta name="description">` — 150–160 chars, incluye emoji inicial.
-3. `<meta name="keywords">` — 30–50 términos, 3 países (HN + CR + US).
-4. SEO técnico — `robots`, `googlebot`, `bingbot`, `revisit-after`, `HandheldFriendly`.
-5. Geolocalización triple — `geo.region` HN + CR + US con ciudades.
-6. Open Graph completo — `og:image:width/height/alt`, `og:locale:alternate`.
-7. Twitter Card — `@LotoHN` en `twitter:site` y `twitter:creator`.
-8. Hreflang — 5 variantes: `es-HN`, `es-CR`, `es-US`, `es`, `x-default`.
-9. Schema.org — `WebPage` o `Article` + `FAQPage` + `BreadcrumbList`. `Organization` global vive en `Layout.astro`.
+3. SEO técnico — `canonical`, `robots`, `googlebot`, `bingbot`.
+4. Open Graph completo — `og:image:width/height/alt`, `og:locale:alternate`.
+5. Twitter Card — `@LotoHN` en `twitter:site` y `twitter:creator`.
+6. Schema.org — `WebPage` o `Article` + `FAQPage` + `BreadcrumbList`. `Organization` global vive en `Layout.astro`.
    En las páginas de resultados el `WebPage` lo emite `<SchemaResultados />` con
    `dateModified` real y un `ItemList` de los sorteos.
    **Nada de `Event` para los sorteos**: Google reserva esas rich results para
    cosas a las que se asiste y su guía antispam de datos estructurados trata como
    abuso etiquetar de `Event` lo que no lo es.
-10. Cobertura geográfica VISIBLE — componente `CoberturaPaises.astro` (HN · CR · US con ciudades). Sustituye a los antiguos bloques ocultos.
-11. Contenido visible — Párrafos reales, FAQ visible, links internos. Un solo `<h1>` por página.
+7. Cobertura geográfica VISIBLE — componente `CoberturaPaises.astro` (HN · CR · US con ciudades). Sustituye a los antiguos bloques ocultos.
+8. Contenido visible — Párrafos reales, FAQ visible, links internos. Un solo `<h1>` por página.
+
+**Nada de metas de relleno** (diciembre de 2026, tras caer un 98 % en
+impresiones): se quitaron `keywords`, `geo.*`/`ICBM`, `revisit-after`,
+`rating`, `distribution`, `coverage`, `target`, `HandheldFriendly`,
+`MobileOptimized`, `DC.title` y el hreflang. Google ignora todas esas metas y
+lo único que aportaban era pinta de sitio sobreoptimizado; el hreflang con
+cinco variantes apuntando a la misma URL no servía para nada en un sitio de un
+solo idioma. **No volver a ponerlos.** El `author` es «LotoHN», nunca «portal
+oficial»: el sitio no es la lotería.
 
 **Regla de fechas:** `datePublished` es fijo (cuándo nació la página, en
 `src/lib/seo.js`). `dateModified` y `article:modified_time` salen del
@@ -371,6 +372,10 @@ golpe:** los huecos dejan de renderizarse y no se pide un solo script de
 terceros. Es la palanca a usar si la indexación vuelve a moverse.
 **`SOCIAL_ACTIVO = false` apaga solo la barra social**, que es el único formato
 flotante del sitio y por tanto el primer sospechoso si algo se mueve.
+**Está apagada desde diciembre de 2026**: la Social Bar de Adsterra es un
+formato de notificaciones dentro de la página, de la misma familia que el push,
+y la portada no se recuperaba con ella puesta. Los banners, el nativo y el
+enlace siguen activos.
 
 ### Por qué cada banner va dentro de un iframe
 
@@ -465,35 +470,10 @@ contenido a un clic en un anuncio: eso es incentivación y la red cierra la
 cuenta. Y cualquier hueco nuevo se declara con `<Anuncio />`, nunca pegando el
 snippet del proveedor en el HTML.
 
-### Promoción propia: EmprendeHN
+### EmprendeHN (retirado)
 
-Aparte de la red, el sitio promociona EmprendeHN (directorio gratuito de
-negocios de Honduras). El único objetivo es que se registren negocios: cada
-banner lleva a `https://emprendehn.com/registro` con
-`utm_source=lotohn&utm_medium=banner&utm_campaign=<campaña>`, y el clic manda
-`banner_click` a Analytics con `banner_campaign` y `banner_id`.
-
-- Son imágenes del propio sitio (`public/logos/emprendehn-*.webp`, a 480, 800 y
-  1264 px) dentro de un `<a>` rotulado «Para emprendedores», con
-  `rel="noopener sponsored"`. Cero scripts de terceros.
-- Clases y atributos con prefijo `promo-emprendehn`. **Nada de `.anuncio` ni de
-  sus contenedores**: los scripts de la red no deben tocarlos y los bloqueadores
-  que buscan `.anuncio` no deben esconderlos.
-- El banner de cada página sale fijo del build (`bannerDeRuta()`: rota en el
-  orden de secciones del sitio, con un hash para rutas fuera de esa lista).
-  Nunca se sortea en el cliente: la imagen cambiaría después de pintarse.
-- **Uno por página**, como una tarjeta más: siempre después de los resultados y
-  con al menos una sección de contenido entre él y cualquier anuncio de la red.
-  Inicio: entre los resultados y el analizador. Juegos: dentro del artículo,
-  entre el `nativo` y el `medio`. Estadísticas y guías: justo antes de los
-  enlaces relacionados.
-- Sin banner: historial (no hay hueco a una sección de distancia de la red),
-  la guía de estrategias (la sección de antes es «Juego responsable»), signos,
-  legales, contacto y 404.
-- `PROMO_ACTIVA = false` en `src/lib/banners.js` los quita todos.
-
-La regla de la sección de por medio vale en los dos sentidos: un hueco nuevo de
-la red tampoco se pega a un `<PromoBanner />`.
+Hubo banners propios de EmprendeHN entre octubre y diciembre de 2026. No
+trajeron registros y se quitaron enteros: componente, librería e imágenes.
 
 ## Google Analytics
 

@@ -2,7 +2,6 @@
 // src/pages/index.astro
 import Layout from '../layouts/Layout.astro';
 import Anuncio from '../components/Anuncio.astro';
-import PromoBanner from '../components/PromoBanner.astro';
 import CoberturaPaises from '../components/CoberturaPaises.astro';
 import AnalizadorIA from '../components/AnalizadorIA.astro';
 import { Dice3, Calendar, Clock, Target, Zap, Dice6, BarChart3, Flame, Snowflake, TrendingUp, ShieldCheck, Clock4, DollarSign, MapPin, AlertTriangle, HelpCircle, Star, Smartphone, CircleDollarSign, Lock, Flag, Lightbulb, Clover,X } from 'lucide-astro';
@@ -20,70 +19,18 @@ const horaISO    = fechaHondurasISO();
 
 <Layout>
 
-
 <Fragment slot="head">
     <title>Resultados Loto Honduras HOY en Vivo | La Diaria, Pega 3, Jugá 3</title>
 
     <meta name="description" content="Resultados de Loto Honduras HOY: La Diaria, Pega 3, Jugá 3, Premia 2 y Súper Premio. Sorteos 11AM, 3PM y 9PM, gratis y en vivo desde HN, CR y EE.UU.">
 
-    <meta name="keywords" content="
-        loto honduras, resultados loto honduras hoy, loto honduras en vivo,
-        juga 3 honduras, pega 3 honduras, premia 2 honduras, la diaria honduras,
-        super premio honduras, numeros ganadores loto, sorteos loto honduras,
-        loteria nacional honduras, resultados loteria honduras, loto hn,
-        loto honduras 11am, loto honduras 3pm, loto honduras 9pm,
-        numeros de la suerte, como ganar loto honduras, estadisticas loto,
-        historico loto honduras, sorteos en vivo, premios loto honduras,
-        ganadores loto, jugadas ganadoras, numeros calientes loto, numeros frios loto,
-        tips loto honduras, estrategias loto, probabilidades loto,
-        cuanto paga juga 3, cuanto paga pega 3, cuanto paga premia 2,
-        donde cobrar loto honduras, horarios sorteos loto,
-        consultar loto honduras, verificar boleto loto,
-        resultados anteriores loto, loto honduras ayer,
-
-        loto honduras costa rica, resultados loto honduras costa rica,
-        loteria honduras en vivo costa rica, juga 3 costa rica, pega 3 costa rica,
-        la diaria honduras costa rica, loto hn costa rica,
-        numeros ganadores loto honduras san jose, loteria hondureña desde costa rica,
-        hondureños en costa rica resultados loto, sorteos honduras costa rica,
-        loto honduras gratis costa rica,
-
-        loto honduras estados unidos, resultados loto honduras usa,
-        loteria hondureña en estados unidos, loto hn miami,
-        juga 3 honduras miami, pega 3 honduras nueva york,
-        la diaria honduras houston, loto honduras los angeles,
-        hondureños en usa resultados loto, diaspora hondureña loto,
-        loteria honduras en vivo estados unidos, loto honduras chicago,
-        loto honduras atlanta, loto hn desde estados unidos,
-        resultados loteria hondureña usa, loto honduras gratis usa
-    ">
-
     <!-- ============== SEO TÉCNICO ============== -->
     <link rel="canonical" href="https://lotohn.com/">
-    <meta name="author" content="LotoHN - Portal Oficial de Resultados">
+    <meta name="author" content="LotoHN">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
     <meta name="bingbot" content="index, follow">
     <meta http-equiv="content-language" content="es">
-    <meta name="revisit-after" content="1 hour">
-    <meta name="rating" content="general">
-    <meta name="distribution" content="global">
-    <meta name="language" content="Spanish">
-    <meta name="coverage" content="Worldwide">
-    <meta name="target" content="all">
-    <meta name="HandheldFriendly" content="True">
-    <meta name="MobileOptimized" content="320">
-
-    <!-- ============== GEOLOCALIZACIÓN — 3 PAÍSES ============== -->
-    <meta name="geo.region" content="HN">
-    <meta name="geo.placename" content="Honduras, Tegucigalpa, San Pedro Sula, La Ceiba, Choloma, El Progreso, Choluteca, Comayagua, Danlí">
-    <meta name="geo.position" content="14.0650;-87.2172">
-    <meta name="ICBM" content="14.0650, -87.2172">
-    <meta name="geo.region" content="CR">
-    <meta name="geo.placename" content="Costa Rica, San José, Alajuela, Heredia, Liberia">
-    <meta name="geo.region" content="US">
-    <meta name="geo.placename" content="Miami FL, Nueva York NY, Houston TX, Los Angeles CA, New Orleans LA">
-    <meta name="DC.title" content="Resultados Loto Honduras - Números Ganadores Actualizados">
 
     <!-- ============== OPEN GRAPH ============== -->
     <meta property="og:type" content="website">
@@ -116,13 +63,6 @@ const horaISO    = fechaHondurasISO();
     <!-- ============== TEMA ============== -->
     <meta name="msapplication-TileColor" content="#8B5CF6">
     <meta name="msapplication-TileImage" content="/mstile-144x144.png">
-
-    <!-- ============== HREFLANG ============== -->
-    <link rel="alternate" hreflang="es-HN" href="https://lotohn.com/">
-    <link rel="alternate" hreflang="es-CR" href="https://lotohn.com/">
-    <link rel="alternate" hreflang="es-US" href="https://lotohn.com/">
-    <link rel="alternate" hreflang="es"    href="https://lotohn.com/">
-    <link rel="alternate" hreflang="x-default" href="https://lotohn.com/">
 
     <!-- ============== SCHEMA.ORG ============== -->
     <SchemaResultados
@@ -270,7 +210,6 @@ const horaISO    = fechaHondurasISO();
         textoCargando="Cargando resultados..."
     />
 
-    <PromoBanner />
 
     <!-- Analizador IA
          Estaba antes del <h1>, así que lo primero que encontraba quien llega
